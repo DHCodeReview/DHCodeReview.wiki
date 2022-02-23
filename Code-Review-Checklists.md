@@ -28,6 +28,17 @@ This checklist has been adapted from the [JOSS review checklist](https://joss.re
 * **Automated tests**: Are there automated tests or manual steps described so that the functionality of the software can be verified?
 * **Community guidelines**: Are there clear guidelines for third parties wishing to 1) Contribute to the software 2) Report issues or problems with the software 3) Seek support?
 * **Github citation file**: Is there a GitHub citation file?
+ 
+## The Code
+* Examine the code
+   * Is the code readable to a human?
+   * Are variables and method names clear?
+   * Is there sufficient documentation for someone to come back 6 months later (or someone new) to understand what the code is doing?
+* Examine the algorithms in detail
+   * Are there any hidden assumptions, not specified, that could cause problems?
+   * Are there edge cases that may not work?
+   * What happens with bad or missing data?
+   * Does the algorithm do what it is supposed to? – Use stepwise abstraction
 
 
 
