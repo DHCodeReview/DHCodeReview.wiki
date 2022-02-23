@@ -16,7 +16,7 @@ This checklist has been adapted from the [JOSS review checklist](https://joss.re
 ## Documentation
 * **A statement of need**: Do the authors clearly state what problems the software is designed to solve and who the target audience is?
 * **Installation instructions**: Is there a clearly-stated list of dependencies? Ideally these should be handled with an automated package management solution.
-* **Example usage**: Do the authors include examples of how to use the software (ideally to solve real-world analysis problems).
+* **Example usage and data**: Do the authors include examples of how to use the software (ideally to solve real-world analysis problems). Do the authors include example data to be used to test the software?
 * **Functionality documentation**: Is the core functionality of the software documented to a satisfactory level (e.g., API method documentation)?
 
 ## Functionality
