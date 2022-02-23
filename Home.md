@@ -1,1 +1,5 @@
 This is the current homepage for the DH Code Review platform, a project of the [DHTech Code Review working group](https://dh-tech.github.io/working-groups/#/). For now, we will use this wiki to keep checklists and guidelines. If you are interested in contributing, please join the #code-review-wg channel on the [DHTech Slack](https://dh-tech.github.io/join) or email Julia Damerow (jdamerow@asu.edu).
+
+If you are here because you are interested in submitting a code review, please refer to [this page](https://github.com/DHCodeReview/DHCodeReview/wiki/Authors:-Preparing-a-Code-Review) and the [author guidelines](https://github.com/DHCodeReview/DHCodeReview/wiki/Code-Review-Guidelines#for-the-code-author).
+
+If you are a reviewer or interested in becoming one, please refer to the [reviewer guidelines](https://github.com/DHCodeReview/DHCodeReview/wiki/Code-Review-Guidelines#for-the-reviewer) and the [review checklist](https://github.com/DHCodeReview/DHCodeReview/wiki/Code-Review-Checklists).
