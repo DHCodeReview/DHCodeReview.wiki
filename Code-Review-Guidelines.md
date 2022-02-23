@@ -1,3 +1,5 @@
+Thanks to Jeffrey Carver for compiling the following guidelines!
+
 # For the Code Author
 * Realize that the goal of code review it to improve the overall code, not to evaluate the quality or worth of the developer.
 * Remove the fear of making mistakes and create an atmosphere where admitting and fixing is OK.
@@ -36,14 +38,3 @@
 * Functionality fits the design/architecture.
 * Code is testable.
 * Code compiles.
-
-# Review process
-* Examine the code.
-   * Is the code readable to a human?
-   * Are variables and method names clear?
-   * Is there sufficient documentation for someone to come back 6 months later (or someone new) to understand what the code is doing?
-* Examine the algorithms in detail
-   * Are there any hidden assumptions, not specified, that could cause problems?
-   * Are there edge cases that may not work?
-   * What happens with bad or missing data?
-   * Does the algorithm do what it is supposed to? – Use stepwise abstraction
