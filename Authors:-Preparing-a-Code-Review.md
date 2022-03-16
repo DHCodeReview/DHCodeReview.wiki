@@ -1,6 +1,16 @@
 # What code can be reviewed?
 Code reviews can be pretty time consuming. When requesting a review, please only submit requests for code that can be understood and reviewed in roughly an hour. This means, at this point, we can't accept requests for extensive libraries and whole desktop or web applications. 
 
+# General requirements
+To effectively review your code, please make sure the following conditions are met:
+* Your repository is publicly available. 
+* There is a LICENSE file in the repository.
+* Documentation is available and clearly accessible (e.g. a README file in the repository).
+   * The documentation contains installation instructions.
+   * The documentation contains a description of what problem the code solves and its functionality.
+* Example data is available.
+
+
 # How to submit a review request?
 When getting ready to submit code for a review, please make sure to have the following information available (you will need them for the submission form):
 
