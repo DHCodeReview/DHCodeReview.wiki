@@ -1,6 +1,6 @@
 # How to use Git to do a complete code review
  
-The following is an update version of [this gists](https://gist.github.com/azu/31ba02b605e87bcb6d30).
+The following is an updated version of [this gists](https://gist.github.com/azu/31ba02b605e87bcb6d30).
 
 When using GitHub’s pull request/code review feature, you can only review and comment on the code that has changed between two branches. To be able to review all code in a branch, we will have to use the following workaround.
 
