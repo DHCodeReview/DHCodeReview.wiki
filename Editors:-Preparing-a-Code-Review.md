@@ -14,11 +14,14 @@ When using GitHub’s pull request/code review feature, you can only review and 
 `On branch empty`  
 `No commits yet`  
 1. Commit your branch: `git commit --allow-empty -m "create empty branch"`
-1. Create a new branch of this empty branch and switch to it: `git checkout -b review`
+1. Create a new branch of this empty branch and switch to it: `git checkout -b dh-code-review`
 1. Now merge the branch you want to review into this branch. You will have to add the allow-unrelated-histories flag to make this work (the following assumes you want to review the master branch):  
 `git merge master --allow-unrelated-histories`
 1. Push the review and the empty branch:  
-`git push origin review`  
+`git push origin dh-code-review`  
 `git push origin empty` 
  
-Now you can go to GitHub and create a pull request from review to empty.
+Now you can go to GitHub and create a pull request from review to empty. When opening the pull request, we recommend you title it "DH Code Review" and put the following into the description field:
+> The ticket for this code review is: [link to ticket]
+> 
+> This repository is ready for review
