@@ -21,7 +21,7 @@ When using GitHub’s pull request/code review feature, you can only review and 
 `git push origin dh-code-review`  
 `git push origin empty` 
  
-Now you can go to GitHub and create a pull request from review to empty. When opening the pull request, we recommend you title it "DH Code Review" and put the following into the description field:
+Now you can go to GitHub and create a pull request from `dh-code-review` to `empty`. When opening the pull request, we recommend you title it "DH Code Review" and put the following into the description field:
 > The ticket for this code review is: [link to ticket]
 > 
 > This repository is ready for review
