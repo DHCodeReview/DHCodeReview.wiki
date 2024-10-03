@@ -9,7 +9,7 @@ When using GitHub’s pull request/code review feature, you can only review and 
 1. Create a new orphaned branch: `git checkout --orphan empty`
 1. Remove all the files that you want to review.
 1. Remove the files you just removed from git (using `git rm`), e.g.  `git rm README.md`.
-1. Git status should now tell you that the branch is `empty` and there is nothing to commit. You might see some files to be committed if you didn't remove all files (if not all files should be reviewed). 
+1. Git status should now tell you that the branch is `empty` and there is nothing to commit. You might see some files to be committed if you didn't remove all files (if not all files should be reviewed).   
 `> git status`  
 `On branch empty`  
 `No commits yet`  
