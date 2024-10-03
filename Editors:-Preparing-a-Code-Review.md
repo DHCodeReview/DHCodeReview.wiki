@@ -9,14 +9,14 @@ When using GitHub’s pull request/code review feature, you can only review and 
 1. Create a new orphaned branch: `git checkout --orphan empty`
 1. Remove all the files that you want to review.
 1. Remove the files you just removed from git (using `git rm`), e.g.  `git rm README.md`.
-1. Git status should now tell you that the branch is empty and there is nothing to commit.  
+1. Git status should now tell you that the branch is `empty` and there is nothing to commit. You might see some files to be committed if you didn't remove all files (if not all files should be reviewed). 
 `> git status`  
 `On branch empty`  
 `No commits yet`  
 1. Commit your branch: `git commit --allow-empty -m "create empty branch"`
 1. Create a new branch of this empty branch and switch to it: `git checkout -b dh-code-review`
-1. Now merge the branch you want to review into this branch. You will have to add the allow-unrelated-histories flag to make this work (the following assumes you want to review the master branch):  
-`git merge master --allow-unrelated-histories`
+1. Now merge the branch you want to review into this branch. You will have to add the allow-unrelated-histories flag to make this work (the following assumes you want to review the `main` branch):  
+`git merge main --allow-unrelated-histories`
 1. Push the review and the empty branch:  
 `git push origin dh-code-review`  
 `git push origin empty` 
